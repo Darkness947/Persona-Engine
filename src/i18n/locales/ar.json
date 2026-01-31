@@ -1,0 +1,114 @@
+{
+    "app": {
+        "title": "محرك الشخصية",
+        "subtitle": "نظام الذكاء التكيفي"
+    },
+    "nav": {
+        "dashboard": "لوحة التحكم",
+        "goals": "الأهداف",
+        "todos": "المهام",
+        "insights": "الرؤى",
+        "patterns": "الأنماط",
+        "settings": "الإعدادات"
+    },
+    "personas": {
+        "title": "اختر شخصيتك",
+        "developer": {
+            "name": "المطور",
+            "description": "محسّن للبرمجة والإنتاجية وسير العمل التقني",
+            "greeting": "مستعد لبناء شيء مذهل؟"
+        },
+        "gamer": {
+            "name": "اللاعب",
+            "description": "واجهة بأسلوب المهام مع الإنجازات والمكافآت",
+            "greeting": "حان وقت الارتقاء!"
+        },
+        "creative": {
+            "name": "المبدع",
+            "description": "تخطيطات ملهمة للفنانين والكتاب والمصممين",
+            "greeting": "دع خيالك يتدفق"
+        },
+        "analyst": {
+            "name": "المحلل",
+            "description": "واجهة تركز على البيانات مع المقاييس والرؤى",
+            "greeting": "الأرقام تروي القصص"
+        }
+    },
+    "goals": {
+        "title": "الأهداف",
+        "addGoal": "إضافة هدف",
+        "progress": "التقدم",
+        "completed": "مكتمل",
+        "inProgress": "قيد التنفيذ",
+        "notStarted": "لم يبدأ",
+        "deadline": "الموعد النهائي",
+        "priority": "الأولوية",
+        "high": "عالية",
+        "medium": "متوسطة",
+        "low": "منخفضة",
+        "noGoals": "لا توجد أهداف بعد. أنشئ واحداً للبدء!"
+    },
+    "todos": {
+        "title": "المهام",
+        "addTask": "إضافة مهمة",
+        "completed": "مكتمل",
+        "pending": "معلق",
+        "overdue": "متأخر",
+        "dragToReorder": "اسحب لإعادة الترتيب",
+        "markComplete": "وضع علامة مكتمل",
+        "delete": "حذف",
+        "noTasks": "كل شيء واضح! أضف مهمة للبدء."
+    },
+    "insights": {
+        "title": "رؤى الشخصية",
+        "ruleTriggered": "تم تفعيل القاعدة",
+        "recommendation": "التوصية",
+        "basedOn": "بناءً على نشاطك",
+        "noInsights": "استمر في استخدام التطبيق لتوليد الرؤى"
+    },
+    "patterns": {
+        "title": "أنماط السلوك",
+        "activityTimeline": "الجدول الزمني للنشاط",
+        "focusHeatmap": "خريطة حرارية للتركيز",
+        "taskCompletion": "معدل إكمال المهام",
+        "activeHours": "ساعات النشاط الأعلى",
+        "streak": "السلسلة الحالية",
+        "days": "أيام",
+        "noData": "لا توجد بيانات كافية بعد. استمر!"
+    },
+    "rules": {
+        "motionReduced": "تم تقليل الحركة بسبب انخفاض إكمال المهام",
+        "motionIncreased": "تم زيادة الحركة لتعزيز التفاعل",
+        "layoutSimplified": "تم تبسيط التخطيط لتركيز أفضل",
+        "layoutExpanded": "تم توسيع التخطيط لعرض شامل",
+        "questMode": "تم تفعيل وضع المهام! أكمل المهام لكسب XP",
+        "densityIncreased": "تم زيادة كثافة المهام للإنتاجية",
+        "stimulationBoosted": "تم تعزيز التحفيز البصري بسبب عدم النشاط"
+    },
+    "settings": {
+        "title": "الإعدادات",
+        "language": "اللغة",
+        "motionIntensity": "شدة الحركة",
+        "subtle": "خفيف",
+        "balanced": "متوازن",
+        "intense": "مكثف",
+        "resetData": "إعادة تعيين جميع البيانات",
+        "exportData": "تصدير البيانات",
+        "importData": "استيراد البيانات"
+    },
+    "common": {
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "confirm": "تأكيد",
+        "close": "إغلاق",
+        "loading": "جاري التحميل...",
+        "error": "حدث خطأ ما",
+        "success": "تم بنجاح!",
+        "welcome": "مرحباً",
+        "today": "اليوم",
+        "thisWeek": "هذا الأسبوع",
+        "thisMonth": "هذا الشهر"
+    }
+}

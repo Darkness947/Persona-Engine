@@ -1,0 +1,114 @@
+{
+    "app": {
+        "title": "Persona Engine",
+        "subtitle": "Adaptive Intelligence System"
+    },
+    "nav": {
+        "dashboard": "Dashboard",
+        "goals": "Goals",
+        "todos": "Tasks",
+        "insights": "Insights",
+        "patterns": "Patterns",
+        "settings": "Settings"
+    },
+    "personas": {
+        "title": "Select Your Persona",
+        "developer": {
+            "name": "Developer",
+            "description": "Optimized for coding, productivity, and technical workflows",
+            "greeting": "Ready to build something amazing?"
+        },
+        "gamer": {
+            "name": "Gamer",
+            "description": "Quest-style interface with achievements and rewards",
+            "greeting": "Time to level up!"
+        },
+        "creative": {
+            "name": "Creative",
+            "description": "Inspiring layouts for artists, writers, and designers",
+            "greeting": "Let your imagination flow"
+        },
+        "analyst": {
+            "name": "Analyst",
+            "description": "Data-focused interface with metrics and insights",
+            "greeting": "Numbers tell stories"
+        }
+    },
+    "goals": {
+        "title": "Goals",
+        "addGoal": "Add Goal",
+        "progress": "Progress",
+        "completed": "Completed",
+        "inProgress": "In Progress",
+        "notStarted": "Not Started",
+        "deadline": "Deadline",
+        "priority": "Priority",
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low",
+        "noGoals": "No goals yet. Create one to get started!"
+    },
+    "todos": {
+        "title": "Tasks",
+        "addTask": "Add Task",
+        "completed": "Completed",
+        "pending": "Pending",
+        "overdue": "Overdue",
+        "dragToReorder": "Drag to reorder",
+        "markComplete": "Mark as complete",
+        "delete": "Delete",
+        "noTasks": "All clear! Add a task to get started."
+    },
+    "insights": {
+        "title": "Persona Insights",
+        "ruleTriggered": "Rule Triggered",
+        "recommendation": "Recommendation",
+        "basedOn": "Based on your activity",
+        "noInsights": "Keep using the app to generate insights"
+    },
+    "patterns": {
+        "title": "Behavior Patterns",
+        "activityTimeline": "Activity Timeline",
+        "focusHeatmap": "Focus Heatmap",
+        "taskCompletion": "Task Completion Rate",
+        "activeHours": "Most Active Hours",
+        "streak": "Current Streak",
+        "days": "days",
+        "noData": "Not enough data yet. Keep going!"
+    },
+    "rules": {
+        "motionReduced": "Motion reduced due to lower task completion",
+        "motionIncreased": "Motion increased to boost engagement",
+        "layoutSimplified": "Layout simplified for better focus",
+        "layoutExpanded": "Layout expanded for comprehensive view",
+        "questMode": "Quest mode activated! Complete tasks to earn XP",
+        "densityIncreased": "Task density increased for productivity",
+        "stimulationBoosted": "Visual stimulation boosted due to inactivity"
+    },
+    "settings": {
+        "title": "Settings",
+        "language": "Language",
+        "motionIntensity": "Motion Intensity",
+        "subtle": "Subtle",
+        "balanced": "Balanced",
+        "intense": "Intense",
+        "resetData": "Reset All Data",
+        "exportData": "Export Data",
+        "importData": "Import Data"
+    },
+    "common": {
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "confirm": "Confirm",
+        "close": "Close",
+        "loading": "Loading...",
+        "error": "Something went wrong",
+        "success": "Success!",
+        "welcome": "Welcome",
+        "today": "Today",
+        "thisWeek": "This Week",
+        "thisMonth": "This Month"
+    }
+}

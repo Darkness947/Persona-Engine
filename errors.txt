@@ -1,0 +1,15 @@
+﻿src/App.tsx(17,92): error TS6133: 'motionIntensity' is declared but its value is never read.
+src/App.tsx(151,34): error TS6133: 'motionIntensity' is declared but its value is never read.
+src/components/BehaviorPatterns/BehaviorPatterns.tsx(53,11): error TS6133: 't' is declared but its value is never read.
+src/components/BehaviorPatterns/BehaviorPatterns.tsx(121,11): error TS6133: 'persona' is declared but its value is never read.
+src/components/Dashboard/Dashboard.tsx(8,20): error TS6133: 'PersonaId' is declared but its value is never read.
+src/components/Goals/Goals.tsx(6,57): error TS6133: 'progressVariants' is declared but its value is never read.
+src/components/Goals/Goals.tsx(111,13): error TS6133: 'goals' is declared but its value is never read.
+src/components/Goals/Goals.tsx(114,11): error TS6133: 'motionIntensity' is declared but its value is never read.
+src/components/PersonaCard/PersonaCard.tsx(5,10): error TS6133: 'cardHoverVariants' is declared but its value is never read.
+src/components/PersonaCard/PersonaCard.tsx(40,17): error TS2353: Object literal may only specify known properties, and 'ringColor' does not exist in type 'MotionStyle'.
+src/components/Settings/Settings.tsx(1,1): error TS6133: 'motion' is declared but its value is never read.
+src/components/Settings/Settings.tsx(70,29): error TS2353: Object literal may only specify known properties, and 'ringColor' does not exist in type 'Properties<string | number, string & {}>'.
+src/components/Settings/Settings.tsx(84,29): error TS2353: Object literal may only specify known properties, and 'ringColor' does not exist in type 'Properties<string | number, string & {}>'.
+src/components/Settings/Settings.tsx(134,33): error TS2353: Object literal may only specify known properties, and 'ringColor' does not exist in type 'Properties<string | number, string & {}>'.
+src/components/Todos/Todos.tsx(123,13): error TS6133: 'todos' is declared but its value is never read.

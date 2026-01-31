@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS Custom Properties for Dynamic Theming */
+:root {
+  /* Default to Developer persona */
+  --persona-primary: #00FFFF;
+  --persona-secondary: #0A2540;
+  --persona-accent: #39FF14;
+  --persona-bg: #0D1117;
+  --persona-surface: #161B22;
+  --persona-text: #E6EDF3;
+  --glow-color: #00FFFF;
+  
+  /* Motion intensity (0-100) */
+  --motion-intensity: 70;
+  
+  /* Layout density */
+  --layout-density: 1;
+  
+  /* Direction for RTL/LTR */
+  --direction: ltr;
+}
+
+/* Persona Theme Overrides */
+[data-persona="developer"] {
+  --persona-primary: #00FFFF;
+  --persona-secondary: #0A2540;
+  --persona-accent: #39FF14;
+  --persona-bg: #0D1117;
+  --persona-surface: #161B22;
+  --persona-text: #E6EDF3;
+  --glow-color: #00FFFF;
+}
+
+[data-persona="gamer"] {
+  --persona-primary: #FF00FF;
+  --persona-secondary: #1A0A2E;
+  --persona-accent: #FFE600;
+  --persona-bg: #0F0F1A;
+  --persona-surface: #1A1A2E;
+  --persona-text: #FFFFFF;
+  --glow-color: #FF00FF;
+}
+
+[data-persona="creative"] {
+  --persona-primary: #FF6B00;
+  --persona-secondary: #2D1B00;
+  --persona-accent: #FF1493;
+  --persona-bg: #1A0F0A;
+  --persona-surface: #2D1F1A;
+  --persona-text: #FFF5EB;
+  --glow-color: #FF6B00;
+}
+
+[data-persona="analyst"] {
+  --persona-primary: #00BFFF;
+  --persona-secondary: #0A1A2D;
+  --persona-accent: #9D00FF;
+  --persona-bg: #0A0F1A;
+  --persona-surface: #141D2B;
+  --persona-text: #E0F0FF;
+  --glow-color: #00BFFF;
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--persona-bg);
+  color: var(--persona-text);
+  min-height: 100vh;
+  transition: background-color 0.5s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* RTL Support */
+[dir="rtl"] body {
+  font-family: 'Tajawal', 'Inter', sans-serif;
+}
+
+/* Utility Classes */
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px var(--glow-color), 0 0 20px var(--glow-color), 0 0 30px var(--glow-color);
+  }
+
+  .text-glow-sm {
+    text-shadow: 0 0 5px var(--glow-color), 0 0 10px var(--glow-color);
+  }
+
+  .bg-persona-primary {
+    background-color: var(--persona-primary);
+  }
+
+  .bg-persona-secondary {
+    background-color: var(--persona-secondary);
+  }
+
+  .bg-persona-surface {
+    background-color: var(--persona-surface);
+  }
+
+  .bg-persona-bg {
+    background-color: var(--persona-bg);
+  }
+
+  .text-persona-primary {
+    color: var(--persona-primary);
+  }
+
+  .text-persona-accent {
+    color: var(--persona-accent);
+  }
+
+  .text-persona-text {
+    color: var(--persona-text);
+  }
+
+  .border-persona-primary {
+    border-color: var(--persona-primary);
+  }
+
+  .border-persona-accent {
+    border-color: var(--persona-accent);
+  }
+
+  .shadow-neon {
+    box-shadow: 0 0 5px var(--glow-color), 0 0 10px var(--glow-color), 0 0 20px var(--glow-color);
+  }
+
+  .shadow-neon-lg {
+    box-shadow: 0 0 10px var(--glow-color), 0 0 20px var(--glow-color), 0 0 40px var(--glow-color);
+  }
+
+  /* Glass morphism effect */
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-dark {
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* Motion intensity helpers */
+  .motion-reduced {
+    --motion-intensity: 0;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .motion-subtle {
+    --motion-intensity: 30;
+  }
+
+  .motion-balanced {
+    --motion-intensity: 70;
+  }
+
+  .motion-intense {
+    --motion-intensity: 100;
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--persona-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--persona-primary);
+  border-radius: 4px;
+  opacity: 0.5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  opacity: 1;
+}
+
+/* Selection styling */
+::selection {
+  background: var(--persona-primary);
+  color: var(--persona-bg);
+}
+
+/* Focus styling for accessibility */
+:focus-visible {
+  outline: 2px solid var(--persona-primary);
+  outline-offset: 2px;
+}
+
+/* Smooth persona transitions */
+.persona-transition {
+  transition: 
+    background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}

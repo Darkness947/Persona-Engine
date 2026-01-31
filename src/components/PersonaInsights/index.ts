@@ -1,0 +1,1 @@
+export { PersonaInsights } from './PersonaInsights'
