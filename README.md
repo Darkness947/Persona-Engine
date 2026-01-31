@@ -1,6 +1,6 @@
 # Persona Engine
 
-A pure front-end adaptive system that dynamically adapts to user personas using rule-based intelligence — no backend, no AI, no servers.
+A pure Front-End adaptive system that dynamically adapts to user personas using rule-based intelligence.
 
 ![Persona Engine](./public/icon.png)
 
