@@ -4,16 +4,16 @@
 
 ```mermaid
 graph TD
-    subgraph "Application Root"
+    subgraph Application_Root
         App[App.tsx]
     end
     
-    subgraph "Layout Components"
+    subgraph Layout_Components
         Sidebar[Sidebar]
         MainContent[MainContent]
     end
     
-    subgraph "View Components"
+    subgraph View_Components
         Dashboard[Dashboard]
         Goals[Goals]
         Todos[Todos]
@@ -22,7 +22,7 @@ graph TD
         Settings[Settings]
     end
     
-    subgraph "Feature Components"
+    subgraph Feature_Components
         PersonaCard[PersonaCard]
         PersonaSelector[PersonaSelector]
         GoalCard[GoalCard]
@@ -32,7 +32,7 @@ graph TD
         WeeklyChart[WeeklyActivity]
     end
     
-    subgraph "UI Primitives"
+    subgraph UI_Primitives
         Button[Button]
         Modal[Modal]
         Input[Input]
@@ -63,7 +63,7 @@ graph TD
 
 ```mermaid
 graph LR
-    subgraph "Store Dependencies"
+    subgraph Store_Dependencies
         PS[personaStore]
         BS[behaviorStore]
         US[uiStore]
@@ -72,7 +72,7 @@ graph LR
         TS[todoStore]
     end
     
-    subgraph "Components"
+    subgraph Components
         App --> US
         App --> PS
         

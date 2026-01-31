@@ -4,13 +4,13 @@
 
 ```mermaid
 graph TB
-    subgraph "Browser Environment"
-        subgraph "React Application"
+    subgraph Browser_Environment
+        subgraph React_Application
             UI[UI Layer]
             Components[Components]
         end
         
-        subgraph "State Management"
+        subgraph State_Management
             PS[personaStore]
             BS[behaviorStore]
             US[uiStore]
@@ -19,12 +19,12 @@ graph TB
             TS[todoStore]
         end
         
-        subgraph "Engine Layer"
+        subgraph Engine_Layer
             RE[Rule Engine]
             MT[Motion System]
         end
         
-        subgraph "Supporting"
+        subgraph Supporting
             I18N[i18next]
             FM[Framer Motion]
         end
@@ -34,9 +34,9 @@ graph TB
     
     User([User]) --> UI
     UI --> Components
-    Components --> State Management
-    RE --> State Management
-    State Management --> DB
+    Components --> State_Management
+    RE --> State_Management
+    State_Management --> DB
     MT --> Components
     I18N --> Components
     FM --> MT
@@ -52,14 +52,14 @@ sequenceDiagram
     participant RE as Rule Engine
     participant US as uiStore
     
-    U->>UI: Interaction (click, task complete)
-    UI->>BS: recordEvent()
+    U->>UI: Interaction
+    UI->>BS: recordEvent
     BS->>BS: Update metrics
     Note over RE: Every 30s
     RE->>BS: Get metrics
     RE->>RE: Evaluate rules
     RE->>US: Execute actions
-    US->>UI: Re-render with new state
+    US->>UI: Re-render
     UI->>U: Visual feedback
 ```
 

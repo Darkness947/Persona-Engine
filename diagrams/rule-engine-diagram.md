@@ -41,7 +41,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    subgraph "Condition Types"
+    subgraph Condition_Types
         A[taskCompletionRate]
         B[inactivityMinutes]
         C[focusStreak]
@@ -49,13 +49,13 @@ flowchart LR
         E[todayTasksCompleted]
     end
     
-    subgraph "Operators"
-        LT["<"]
-        GT[">"]
-        LTE["<="]
-        GTE[">="]
-        EQ["=="]
-        NEQ["!="]
+    subgraph Operators
+        LT[less than]
+        GT[greater than]
+        LTE[less or equal]
+        GTE[greater or equal]
+        EQ[equals]
+        NEQ[not equals]
     end
     
     A --> CompareNumeric
@@ -88,17 +88,11 @@ flowchart TD
 
 ## Default Rule Priority
 
-```mermaid
-gantt
-    title Rule Priority (Higher = First)
-    dateFormat X
-    axisFormat %s
-    
-    section Rules
-    Motion Reduce (P10)    :10, 1
-    Inactivity Stimulate (P8)    :8, 1
-    Focus Simplify (P7)    :7, 1
-    High Activity Expand (P6)    :6, 1
-    Developer Density (P5)    :5, 1
-    Gamer Quest (P5)    :5, 1
-```
+| Priority | Rule Name |
+|----------|-----------|
+| 10 | Motion Reduce |
+| 8 | Inactivity Stimulate |
+| 7 | Focus Simplify |
+| 6 | High Activity Expand |
+| 5 | Developer Density |
+| 5 | Gamer Quest |
